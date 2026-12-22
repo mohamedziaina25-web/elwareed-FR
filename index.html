@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="fr" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>أكاديمية الوريد التعليمية | EL WAREED ACADEMY</title>
+  <title>Académie El Wareed | EL WAREED ACADEMY</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
@@ -31,9 +31,10 @@
       color: var(--cream);
       line-height: 1.7;
       padding-bottom: 88px;
+      overflow-x: hidden;
     }
 
-    /* شريط علوي ثابت */
+    /* En-tête fixe */
     .topbar {
       position: sticky;
       top: 0;
@@ -44,7 +45,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
+      gap: 12px;
       border-bottom: 2px solid var(--gold);
       box-shadow: 0 2px 10px rgba(0,0,0,0.22);
     }
@@ -78,37 +79,21 @@
     .topbar-title { font-size: 0.98rem; font-weight: 800; line-height: 1.2; }
     .topbar-sub { font-size: 0.7rem; opacity: 0.9; letter-spacing: 0.5px; }
 
-    .lang-switcher {
-      display: flex;
-      gap: 4px;
-      background-color: var(--crimson);
-      padding: 3px;
-      border-radius: 999px;
-      border: 1px solid var(--gold);
-      flex-shrink: 0;
-    }
-
-    .lang-btn {
-      background: transparent;
-      color: var(--cream);
-      border: none;
-      border-radius: 999px;
-      padding: 5px 10px;
-      font-family: inherit;
-      font-size: 0.78rem;
-      font-weight: 800;
-      cursor: pointer;
-      transition: background-color 0.15s ease, color 0.15s ease;
-    }
-
-    .lang-btn.active {
+    .topbar-cta {
       background-color: var(--cream);
       color: var(--crimson-deep);
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 0.82rem;
+      padding: 7px 12px;
+      border-radius: 999px;
+      white-space: nowrap;
+      flex-shrink: 0;
     }
 
     .container { max-width: 900px; margin: 0 auto; padding: 0 16px; }
 
-    /* القسم الترحيبي */
+    /* Section héro */
     .hero {
       background: linear-gradient(180deg, var(--crimson-dark) 0%, var(--crimson) 100%);
       color: var(--cream);
@@ -129,7 +114,7 @@
     }
 
     .hero h1 {
-      font-size: clamp(1.65rem, 4.5vw, 2.4rem);
+      font-size: clamp(1.6rem, 4.5vw, 2.35rem);
       font-weight: 800;
       margin-bottom: 12px;
       color: #fff;
@@ -171,7 +156,7 @@
     .btn-gold { background-color: var(--gold); color: #fff; }
     .btn-teal { background-color: var(--teal); color: #fff; }
 
-    /* الإحصائيات */
+    /* Statistiques */
     .stats {
       padding: 36px 0 20px;
       text-align: center;
@@ -193,7 +178,7 @@
     }
     .stat-label { font-size: 0.98rem; color: var(--ink); font-weight: 700; }
 
-    /* عنوان مشروع الختم */
+    /* Bannière Projet Khatm */
     .project-banner {
       text-align: center;
       padding: 20px 16px 10px;
@@ -213,7 +198,7 @@
       border-radius: 4px;
     }
 
-    /* بطاقة الجائزة الكبرى */
+    /* Carte grand prix */
     .prize-card {
       background: linear-gradient(135deg, var(--crimson-deep) 0%, #440F0F 100%);
       color: #fff;
@@ -225,22 +210,22 @@
       box-shadow: 0 10px 24px rgba(0,0,0,0.22);
     }
 
-    .prize-card h3 { font-size: 1.45rem; font-weight: 800; margin-bottom: 10px; }
+    .prize-card h3 { font-size: 1.4rem; font-weight: 800; margin-bottom: 10px; }
     .prize-card p { color: var(--cream); font-size: 0.98rem; }
 
-    /* مميزات المشروع */
+    /* Détails du Projet Khatm */
     .section-box {
       background-color: var(--surface);
       color: var(--ink);
       border-radius: 16px;
-      padding: 28px 22px;
+      padding: 28px 20px;
       margin-bottom: 32px;
       border: 1px solid rgba(30,79,78,0.14);
     }
 
     .section-heading {
       text-align: center;
-      font-size: 1.55rem;
+      font-size: 1.5rem;
       font-weight: 800;
       color: var(--ink);
       margin-bottom: 18px;
@@ -255,30 +240,32 @@
     .features-list { list-style: none; display: grid; gap: 12px; }
     .features-list li {
       background-color: #fff;
-      border-inline-start: 4px solid var(--crimson);
+      border-left: 4px solid var(--crimson);
       padding: 12px 16px;
       border-radius: 8px;
       font-weight: 600;
+      overflow-wrap: anywhere;
     }
 
     .riwayat-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
       gap: 10px;
-      margin: 12px 0;
+      margin-top: 12px;
     }
 
     .riwaya-box {
       background-color: var(--cream);
       border: 1px solid rgba(30,79,78,0.18);
       border-radius: 10px;
-      padding: 10px;
+      padding: 10px 8px;
       text-align: center;
       font-weight: 700;
-      font-size: 0.92rem;
+      font-size: 0.88rem;
+      overflow-wrap: anywhere;
     }
 
-    /* البرامج والدورات */
+    /* Programmes */
     .courses-grid { display: grid; gap: 18px; margin-bottom: 34px; }
 
     .course-card {
@@ -304,48 +291,41 @@
     .course-card h3 { font-size: 1.3rem; font-weight: 800; margin-bottom: 8px; }
     .course-card p { color: var(--muted); margin-bottom: 16px; }
 
-    /* إدارة الأكاديمية */
+    /* Direction */
     .admin-card {
       background-color: var(--surface);
       color: var(--ink);
       border-radius: 16px;
       padding: 26px 22px;
-      border-inline-start: 6px solid var(--gold);
+      border-left: 6px solid var(--gold);
       margin-bottom: 34px;
     }
 
     .admin-card h3 { color: var(--crimson); font-size: 1.25rem; font-weight: 800; margin-bottom: 8px; }
     .admin-card p { color: var(--muted); }
 
-    /* استمارة التسجيل الأولي */
+    /* Formulaire d'inscription */
     .form-card {
-      background-color: var(--surface);
-      color: var(--ink);
-      border: 2px solid var(--gold);
+      background-color: var(--crimson-deep);
+      color: var(--cream);
+      border: 1.5px solid var(--gold);
       border-radius: 18px;
       padding: 28px 22px;
       margin-bottom: 36px;
-      box-shadow: 0 10px 24px rgba(0,0,0,0.22);
     }
 
-    .form-card h2 {
-      text-align: center;
-      font-size: 1.55rem;
-      font-weight: 800;
-      margin-bottom: 18px;
-      color: var(--crimson);
-    }
+    .form-card h2 { text-align: center; font-size: 1.5rem; font-weight: 800; margin-bottom: 18px; color: #fff; }
 
     .field { margin-bottom: 14px; }
-    .field label { display: block; margin-bottom: 6px; font-weight: 700; font-size: 0.92rem; color: var(--ink); }
+    .field label { display: block; margin-bottom: 6px; font-weight: 700; font-size: 0.92rem; }
     .field input, .field select {
       width: 100%;
       padding: 12px 14px;
       border-radius: 10px;
-      border: 1.5px solid rgba(30,79,78,0.25);
+      border: none;
       font-family: inherit;
       font-size: 0.98rem;
-      background-color: #fff;
+      background-color: var(--surface);
       color: var(--ink);
     }
 
@@ -355,9 +335,9 @@
     }
 
     .country-count {
-      font-size: 0.82rem;
-      color: var(--muted);
-      font-weight: 700;
+      font-size: 0.8rem;
+      color: var(--cream);
+      opacity: 0.88;
       margin-top: 6px;
     }
 
@@ -370,11 +350,11 @@
       border-top: 2px solid var(--gold);
     }
 
-    /* زر واتساب ثابت في أسفل زاوية الشاشة */
+    /* Bouton WhatsApp fixe en bas à droite */
     .wa-fab {
       position: fixed;
       bottom: 18px;
-      inset-inline-end: 18px;
+      right: 18px;
       z-index: 90;
       display: flex;
       align-items: center;
@@ -399,33 +379,28 @@
   <header class="topbar">
     <div class="topbar-brand">
       <div class="logo-badge">
-        <img src="logo.jpg" alt="شعار أكاديمية الوريد" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+        <img src="logo.jpg" alt="Logo Académie El Wareed" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
         <svg style="display:none; width:28px; height:28px;" viewBox="0 0 64 64" fill="none" aria-hidden="true">
           <path d="M16 42C24 28 36 22 48 20C42 32 34 40 20 46" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
           <circle cx="44" cy="18" r="5" fill="#FFFFFF"/>
         </svg>
       </div>
       <div>
-        <div class="topbar-title" data-i18n="brandTitle">أكاديمية الوريد التعليمية</div>
+        <div class="topbar-title">Académie El Wareed</div>
         <div class="topbar-sub">EL WAREED ACADEMY</div>
       </div>
     </div>
-
-    <div class="lang-switcher" role="group" aria-label="Language switcher">
-      <button type="button" class="lang-btn active" data-lang="ar" onclick="setLang('ar')">العربية</button>
-      <button type="button" class="lang-btn" data-lang="fr" onclick="setLang('fr')">FR</button>
-      <button type="button" class="lang-btn" data-lang="en" onclick="setLang('en')">EN</button>
-    </div>
+    <a class="topbar-cta" href="#register-form">Inscription</a>
   </header>
 
   <section class="hero">
     <div class="container">
-      <div class="pill" data-i18n="pill">التسجيل متاح للجزائر وجميع دول العالم · دراسة عن بُعد</div>
-      <h1 data-i18n="heroTitle">نرتقي بالهمم في رحاب القرآن الكريم والعلوم الشرعية</h1>
-      <p data-i18n="heroDesc">أكاديمية تعليمية متخصصة في تحفيظ القرآن الكريم بالقراءات والروايات المتواترة، وإعداد مرشدي الحج والعمرة بإشراف نخبة من الأساتذة المتقنين.</p>
+      <div class="pill">Inscription ouverte pour l'Algérie et le monde entier · À distance</div>
+      <h1>Élever les ambitions dans le Coran et les sciences islamiques</h1>
+      <p>Académie dédiée à la mémorisation du Coran selon les lectures authentiques et à la formation de guides du Hajj et de la Omra, encadrée par des enseignants qualifiés.</p>
       <div class="btn-stack">
-        <a class="btn btn-cream" href="#register-form" data-i18n="ctaRegister">سجّل الآن في دفعة 2027</a>
-        <a class="btn btn-gold" href="https://t.me/elwareed_officiel" target="_blank" rel="noopener" data-i18n="ctaTelegram">المجموعة العامة على تلغرام</a>
+        <a class="btn btn-cream" href="#register-form">S'inscrire — Promotion 2027</a>
+        <a class="btn btn-gold" href="https://t.me/elwareed_officiel" target="_blank" rel="noopener">Groupe Telegram officiel</a>
       </div>
     </div>
   </section>
@@ -434,47 +409,167 @@
     <section class="stats">
       <div class="stat-item">
         <div class="stat-num">151,000+</div>
-        <div class="stat-label" data-i18n="statIg">متابع على إنستغرام</div>
+        <div class="stat-label">abonnés sur Instagram</div>
       </div>
       <div class="stat-item">
         <div class="stat-num">220,000+</div>
-        <div class="stat-label" data-i18n="statFb">متابع على فيسبوك</div>
+        <div class="stat-label">abonnés sur Facebook</div>
       </div>
       <div class="stat-item">
-        <div class="stat-num" data-i18n="statYearNum">سنة واحدة</div>
-        <div class="stat-label" data-i18n="statYearLabel">مدة مشروع ختم القرآن الكريم</div>
+        <div class="stat-num">1 an</div>
+        <div class="stat-label">durée du Projet Khatm</div>
       </div>
       <div class="stat-item">
-        <div class="stat-num" data-i18n="statUmrahNum">3 عمرات</div>
-        <div class="stat-label" data-i18n="statUmrahLabel">جوائز مجانية لأول ثلاث خاتمات</div>
+        <div class="stat-num">3 Omras</div>
+        <div class="stat-label">offertes aux 3 premières diplômées</div>
       </div>
       <div class="stat-item">
-        <div class="stat-num" data-i18n="statRiwayatNum">3 روايات</div>
-        <div class="stat-label" data-i18n="statRiwayatLabel">ورش · حفص · قالون</div>
+        <div class="stat-num">3 Riwayat</div>
+        <div class="stat-label">Warch · Hafs · Qaloun</div>
       </div>
     </section>
 
     <section class="project-banner">
-      <h2 data-i18n="projectBanner">مشروع ختم القرآن الكريم في سنة واحدة</h2>
+      <h2>Projet Khatm du Coran en un an</h2>
       <div class="divider"></div>
       <div class="prize-card">
-        <h3 data-i18n="prizeTitle">🏆 جائزة كبرى للمتميزات: عمرة مجانية لأول 3 خاتمات</h3>
-        <p data-i18n="prizeDesc">فرصة استثنائية لختم كتاب الله كاملاً في 12 شهراً من الحفظ والمتابعة بعد إتمام مرحلة التجويد، وتتويج الأوائل بعمرة هدية.</p>
+        <h3>🏆 Grand prix : une Omra offerte aux 3 premières</h3>
+        <p>Terminez le Coran en 12 mois de mémorisation et de suivi après la phase de Tajwid, avec une Omra offerte aux 3 premières.</p>
       </div>
     </section>
 
     <section class="section-box">
-      <h2 class="section-heading" data-i18n="khatmHeading">شرح تفصيلي لدورة مشروع الختم</h2>
-      <p class="project-desc" data-i18n="khatmDesc">
-        يبدأ مشروع الختم بمرحلة تمهيدية تدرس فيها الطالبة أحكام التجويد من الصفر لمدة تقارب شهر إلى شهر ونصف، ثم تجتاز امتحاناً في أحكام التجويد؛ وإذا تحصلت على علامة تفوق 70% تنتقل مباشرة إلى مشروع الختم، حيث تحفظ القرآن الكريم مع أستاذة مباشرة وتصحح لها الأستاذة التلاوة لمدة سنة كاملة تختم فيها القرآن، وإذا كانت من الثلاث الأوائل تحصل على عمرة هدية.
+      <h2 class="section-heading">Présentation détaillée du Projet Khatm</h2>
+      <p class="project-desc">
+        Le <strong>Projet Khatm</strong> débute par une phase préparatoire d'environ <strong>1 à 1,5 mois</strong> pour étudier les règles du Tajwid depuis zéro, suivie d'un examen. Avec une note supérieure à <strong>70 %</strong>, l'étudiante intègre le suivi direct avec une enseignante pendant <strong>1 an complet</strong> pour terminer le Coran avec correction de la récitation, et une <strong>Omra offerte</strong> aux 3 premières.
       </p>
       <ul class="features-list">
-        <li data-i18n="feat1">المرحلة التمهيدية: دراسة أحكام التجويد من الصفر لمدة شهر إلى شهر ونصف تقريباً.</li>
-        <li data-i18n="feat2">شرط الانتقال: اجتياز امتحان أحكام التجويد والحصول على علامة فوق 70%.</li>
-        <li data-i18n="feat3">مرحلة الختم: حفظ القرآن مع أستاذة مباشرة وتصحيح التلاوة لمدة سنة كاملة لختم القرآن.</li>
-        <li data-i18n="feat4">الجائزة: عمرة هدية لأول 3 خاتمات.</li>
+        <li>Phase préparatoire : étude du Tajwid depuis zéro (environ 1 à 1,5 mois).</li>
+        <li>Condition de passage : réussir l'examen de Tajwid avec plus de 70 %.</li>
+        <li>Phase Khatm : mémorisation et correction directe avec une enseignante pendant 1 an.</li>
+        <li>Récompense : une Omra offerte aux 3 premières diplômées.</li>
         <li>
-          <span data-i18n="featRiwayat">إتاحة الحفظ عن بُعد بروايات:</span>
+          Mémorisation à distance disponible en :
           <div class="riwayat-grid">
-            <div class="riwaya-box" data-i18n="warsh">ورش عن نافع</div>
-            <div class="riwaya-box" data-i18n="hafs">حفص عن
+            <div class="riwaya-box">Warch 'an Nafi'</div>
+            <div class="riwaya-box">Hafs 'an 'Asim</div>
+            <div class="riwaya-box">Qaloun 'an Nafi'</div>
+          </div>
+        </li>
+        <li>Inscription ouverte en Algérie et dans le monde entier.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2 class="section-heading" style="color: #fff; margin-top: 10px;">Programmes et formations</h2>
+      <div class="courses-grid">
+        <article class="course-card">
+          <span class="tag">Programme coranique</span>
+          <h3>Projet Khatm</h3>
+          <p>Tajwid depuis zéro (1 à 1,5 mois), examen &gt; 70 %, puis 1 an de mémorisation et correction directe avec une enseignante. Omra offerte aux 3 premières.</p>
+          <a class="btn btn-teal" href="https://wa.me/213562189734?text=Bonjour%2C%20je%20souhaite%20m%27inscrire%20au%20Projet%20Khatm%20%C3%A0%20l%27Acad%C3%A9mie%20El%20Wareed." target="_blank" rel="noopener">S'inscrire au Projet Khatm</a>
+        </article>
+
+        <article class="course-card">
+          <span class="tag">Formation</span>
+          <h3>Formation Guide Hajj &amp; Omra</h3>
+          <p>Formation complète en jurisprudence du Hajj et de la Omra, gestion des groupes, premiers secours, communication et accompagnement sur le terrain.</p>
+          <a class="btn btn-teal" href="https://wa.me/213562189734?text=Bonjour%2C%20je%20souhaite%20m%27inscrire%20%C3%A0%20la%20Formation%20Guide%20Hajj%20%26%20Omra%20%C3%A0%20l%27Acad%C3%A9mie%20El%20Wareed." target="_blank" rel="noopener">S'inscrire à la formation</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="admin-card">
+      <h2 class="section-heading" style="text-align: left; margin-bottom: 12px;">Direction de l'académie</h2>
+      <h3>Sous la direction de : Mme Ghadir Zenimi</h3>
+      <p>À l'Académie El Wareed, nous allions authenticité de la transmission et outils modernes pour permettre à chaque étudiant d'atteindre son objectif où qu'il se trouve.</p>
+    </section>
+
+    <section id="register-form" class="form-card">
+      <h2>Formulaire de pré-inscription</h2>
+      <form onsubmit="sendToWhatsApp(event)">
+        <div class="field">
+          <label for="fullName">Nom complet</label>
+          <input id="fullName" type="text" required placeholder="Entrez votre nom complet" />
+        </div>
+        <div class="field">
+          <label for="program">Programme souhaité</label>
+          <select id="program">
+            <option value="Projet Khatm">Projet Khatm</option>
+            <option value="Formation Guide Hajj & Omra">Formation Guide Hajj &amp; Omra</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="countrySearch">Pays (recherchez votre pays)</label>
+          <input id="countrySearch" class="country-search" type="search" placeholder="Tapez le nom du pays..." oninput="filterCountries()" />
+          <select id="country" required></select>
+          <div id="countryCount" class="country-count"></div>
+        </div>
+        <button class="btn btn-cream" type="submit">Envoyer l'inscription via WhatsApp</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    Académie El Wareed — WhatsApp : 0562189734 — Telegram : @elwareed_officiel
+  </footer>
+
+  <!-- Bouton WhatsApp fixe en bas à droite -->
+  <a class="wa-fab" href="https://wa.me/213562189734" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+      <path d="M16 3C8.82 3 3 8.82 3 16c0 2.3.6 4.55 1.74 6.53L3 29l6.67-1.72A12.93 12.93 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3zm7.53 18.43c-.32.9-1.85 1.72-2.58 1.83-.69.1-1.56.14-2.51-.16-.58-.18-1.32-.43-2.27-.84-3.99-1.72-6.6-5.74-6.8-6.01-.2-.27-1.62-2.16-1.62-4.12 0-1.96 1.03-2.92 1.39-3.32.36-.4.8-.5 1.07-.5.27 0 .53 0 .77.01.25.01.58-.09.91.7.34.81 1.15 2.8 1.25 3 .1.2.17.44.03.71-.13.27-.2.44-.4.68-.2.24-.42.53-.6.71-.2.2-.41.42-.18.82.23.4 1.04 1.72 2.24 2.79 1.54 1.37 2.84 1.8 3.24 2 .4.2.64.17.88-.1.24-.27 1.01-1.18 1.28-1.58.27-.4.54-.34.91-.2.37.13 2.35 1.11 2.75 1.31.4.2.67.3.77.47.1.17.1.99-.22 1.89z"/>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <script>
+    const COUNTRIES = [
+      "Algérie", "France", "Belgique", "Suisse", "Canada", "Maroc", "Tunisie", "Arabie saoudite",
+      "Émirats arabes unis", "Qatar", "Koweït", "Bahreïn", "Oman", "Égypte", "Jordanie", "Liban",
+      "Royaume-Uni", "Allemagne", "Espagne", "Italie", "États-Unis", "Pays-Bas", "Suède", "Norvège",
+      "Danemark", "Finlande", "Portugal", "Autriche", "Irlande", "Pologne", "Roumanie", "Grèce",
+      "Turquie", "Malaisie", "Indonésie", "Pakistan", "Inde", "Sénégal", "Mali", "Niger", "Mauritanie",
+      "Côte d'Ivoire", "Cameroun", "Australie", "Brésil", "Argentine", "Chine", "Japon", "Afrique du Sud"
+    ];
+
+    function populateCountries(filterText = "") {
+      const select = document.getElementById("country");
+      const previousValue = select.value || "Algérie";
+      const q = filterText.trim().toLowerCase();
+
+      const matches = COUNTRIES.filter((c) => !q || c.toLowerCase().includes(q));
+      select.innerHTML = "";
+
+      matches.forEach((name) => {
+        const opt = document.createElement("option");
+        opt.value = name;
+        opt.textContent = name;
+        select.appendChild(opt);
+      });
+
+      if (matches.includes(previousValue)) {
+        select.value = previousValue;
+      } else if (matches.length > 0) {
+        select.value = matches[0];
+      }
+
+      document.getElementById("countryCount").textContent = `Pays affichés : ${matches.length}`;
+    }
+
+    function filterCountries() {
+      populateCountries(document.getElementById("countrySearch").value);
+    }
+
+    function sendToWhatsApp(e) {
+      e.preventDefault();
+      const name = document.getElementById("fullName").value.trim();
+      const program = document.getElementById("program").value;
+      const country = document.getElementById("country").value || "Algérie";
+      const msg = `Bonjour, je souhaite m'inscrire à l'Académie El Wareed.\nNom : ${name}\nProgramme : ${program}\nPays : ${country}`;
+      window.open(`https://wa.me/213562189734?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+    }
+
+    populateCountries();
+  </script>
+</body>
+</html>
